@@ -1,0 +1,14 @@
+[project]
+name = "embed3d"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=2.4.4",
+    "openai>=2.36.0",
+    "python-dotenv>=1.2.2",
+    "scikit-learn>=1.4.0",
+    "tqdm>=4.67.3",
+    "umap-learn>=0.5.6",
+]

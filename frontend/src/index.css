@@ -1,0 +1,14 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: #080810;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+}
