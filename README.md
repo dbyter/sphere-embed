@@ -1,4 +1,4 @@
-# 3D Embedding Explorer
+# Sphere Embed
 
 > **Disclaimer:** This project and documentation were mostly vibe coded with Claude. Proceed accordingly.
 
@@ -67,7 +67,7 @@ React Three Fiber  →  interactive 3D visualization
 ## Project structure
 
 ```
-3D-embed/
+sphere-embed/
 ├── backend/                  # Python pipeline (uv)
 │   ├── words.py              # 1002 words × 15 categories
 │   ├── embed.py              # OpenAI → SQLite (multithreaded, idempotent)
